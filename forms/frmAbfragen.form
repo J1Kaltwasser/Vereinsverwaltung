@@ -1,0 +1,307 @@
+﻿Version =20
+VersionRequired =20
+Begin Form
+    DividingLines = NotDefault
+    AllowDesignChanges = NotDefault
+    DefaultView =0
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    GridY =10
+    Width =6994
+    DatasheetFontHeight =11
+    ItemSuffix =11
+    Right =50000
+    Bottom =50000
+    RecSrcDt = Begin
+        0x91da9d63b6a4e640
+    End
+    DatasheetFontName ="Calibri"
+    AllowDatasheetView =0
+    FilterOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =15921906
+    DatasheetGridlinesColor12 =0
+    FitToScreen =1
+    DatasheetBackThemeColorIndex =1
+    BorderThemeColorIndex =3
+    ThemeFontIndex =1
+    ForeThemeColorIndex =0
+    AlternateBackThemeColorIndex =1
+    AlternateBackShade =95.0
+    Begin
+        Begin Label
+            BackStyle =0
+            FontSize =11
+            FontName ="Calibri"
+            ThemeFontIndex =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =0
+            BorderTint =50.0
+            ForeThemeColorIndex =0
+            ForeTint =50.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin CommandButton
+            Width =1701
+            Height =283
+            FontSize =11
+            FontWeight =400
+            FontName ="Calibri"
+            ForeThemeColorIndex =0
+            ForeTint =75.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+            UseTheme =1
+            Shape =1
+            Gradient =12
+            BackThemeColorIndex =4
+            BackTint =60.0
+            BorderLineStyle =0
+            BorderThemeColorIndex =4
+            BorderTint =60.0
+            ThemeFontIndex =1
+            HoverThemeColorIndex =4
+            HoverTint =40.0
+            PressedThemeColorIndex =4
+            PressedShade =75.0
+            HoverForeThemeColorIndex =0
+            HoverForeTint =75.0
+            PressedForeThemeColorIndex =0
+            PressedForeTint =75.0
+        End
+        Begin Section
+            Height =8447
+            Name ="Detailbereich"
+            AlternateBackThemeColorIndex =1
+            AlternateBackShade =95.0
+            BackThemeColorIndex =1
+            Begin
+                Begin Label
+                    OverlapFlags =85
+                    Left =623
+                    Top =566
+                    Width =3855
+                    Height =315
+                    BorderColor =8355711
+                    ForeColor =8355711
+                    Name ="Bezeichnungsfeld1"
+                    Caption ="Welche Abfrage möchten Sie ausführen?"
+                    GridlineColor =10921638
+                    LayoutCachedLeft =623
+                    LayoutCachedTop =566
+                    LayoutCachedWidth =4478
+                    LayoutCachedHeight =881
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =566
+                    Top =1417
+                    ForeColor =4210752
+                    Name ="optAktiveMitglieder"
+                    Caption ="Aktive Mitglieder"
+                    OnClick ="[Event Procedure]"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =566
+                    LayoutCachedTop =1417
+                    LayoutCachedWidth =2267
+                    LayoutCachedHeight =1700
+                    BackColor =14461583
+                    BorderColor =14461583
+                    HoverColor =15189940
+                    PressedColor =9917743
+                    HoverForeColor =4210752
+                    PressedForeColor =4210752
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =566
+                    Top =1984
+                    Width =3411
+                    TabIndex =1
+                    ForeColor =4210752
+                    Name ="optAusgetreten"
+                    Caption ="Ausgetretene Mitglieder"
+                    OnClick ="[Event Procedure]"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =566
+                    LayoutCachedTop =1984
+                    LayoutCachedWidth =3977
+                    LayoutCachedHeight =2267
+                    BackColor =14461583
+                    BorderColor =14461583
+                    HoverColor =15189940
+                    PressedColor =9917743
+                    HoverForeColor =4210752
+                    PressedForeColor =4210752
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =566
+                    Top =2551
+                    Width =3411
+                    TabIndex =2
+                    ForeColor =4210752
+                    Name ="optGekuendigt"
+                    Caption ="Gekündigte Mitglieder"
+                    OnClick ="[Event Procedure]"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =566
+                    LayoutCachedTop =2551
+                    LayoutCachedWidth =3977
+                    LayoutCachedHeight =2834
+                    BackColor =14461583
+                    BorderColor =14461583
+                    HoverColor =15189940
+                    PressedColor =9917743
+                    HoverForeColor =4210752
+                    PressedForeColor =4210752
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =566
+                    Top =3118
+                    Width =3411
+                    TabIndex =3
+                    ForeColor =4210752
+                    Name ="optBeitraegeNachJahr"
+                    Caption ="Beiträge nach Jahr"
+                    OnClick ="[Event Procedure]"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =566
+                    LayoutCachedTop =3118
+                    LayoutCachedWidth =3977
+                    LayoutCachedHeight =3401
+                    BackColor =14461583
+                    BorderColor =14461583
+                    HoverColor =15189940
+                    PressedColor =9917743
+                    HoverForeColor =4210752
+                    PressedForeColor =4210752
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =566
+                    Top =3685
+                    TabIndex =4
+                    ForeColor =4210752
+                    Name ="optBeitraegeOffen"
+                    Caption ="Beiträge offen"
+                    OnClick ="[Event Procedure]"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =566
+                    LayoutCachedTop =3685
+                    LayoutCachedWidth =2267
+                    LayoutCachedHeight =3968
+                    BackColor =14461583
+                    BorderColor =14461583
+                    HoverColor =15189940
+                    PressedColor =9917743
+                    HoverForeColor =4210752
+                    PressedForeColor =4210752
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =566
+                    Top =4251
+                    TabIndex =5
+                    ForeColor =4210752
+                    Name ="optBeitraegeBezahlt"
+                    Caption ="Beiträge bezahlt"
+                    OnClick ="[Event Procedure]"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =566
+                    LayoutCachedTop =4251
+                    LayoutCachedWidth =2267
+                    LayoutCachedHeight =4534
+                    BackColor =14461583
+                    BorderColor =14461583
+                    HoverColor =15189940
+                    PressedColor =9917743
+                    HoverForeColor =4210752
+                    PressedForeColor =4210752
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =566
+                    Top =4818
+                    Width =3411
+                    TabIndex =6
+                    ForeColor =4210752
+                    Name ="optNachMitgliedsgruppe"
+                    Caption ="Mitglieder nach Mitgliedsgruppe"
+                    OnClick ="[Event Procedure]"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =566
+                    LayoutCachedTop =4818
+                    LayoutCachedWidth =3977
+                    LayoutCachedHeight =5101
+                    BackColor =14461583
+                    BorderColor =14461583
+                    HoverColor =15189940
+                    PressedColor =9917743
+                    HoverForeColor =4210752
+                    PressedForeColor =4210752
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =566
+                    Top =5385
+                    Width =1758
+                    Height =293
+                    TabIndex =7
+                    ForeColor =4210752
+                    Name ="optJahresstatistik"
+                    Caption ="Jahresstatistik"
+                    OnClick ="[Event Procedure]"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =566
+                    LayoutCachedTop =5385
+                    LayoutCachedWidth =2324
+                    LayoutCachedHeight =5678
+                    BackColor =14461583
+                    BorderColor =14461583
+                    HoverColor =15189940
+                    PressedColor =9917743
+                    HoverForeColor =4210752
+                    PressedForeColor =4210752
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =566
+                    Top =6236
+                    Width =1125
+                    Height =630
+                    TabIndex =8
+                    ForeColor =4210752
+                    Name ="cmdZurück"
+                    Caption ="Zurück"
+                    OnClick ="[Event Procedure]"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =566
+                    LayoutCachedTop =6236
+                    LayoutCachedWidth =1691
+                    LayoutCachedHeight =6866
+                    BackColor =14461583
+                    BorderColor =14461583
+                    HoverColor =15189940
+                    PressedColor =9917743
+                    HoverForeColor =4210752
+                    PressedForeColor =4210752
+                End
+            End
+        End
+    End
+End
+CodeBehindForm
+' See "frmAbfragen.cls"

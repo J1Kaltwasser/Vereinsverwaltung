@@ -1,0 +1,9 @@
+﻿{
+  "Info": {
+    "Class": "clsDbQuery",
+    "Description": "qry_Spenden"
+  },
+  "Items": {
+    "QueryType": 0
+  }
+}

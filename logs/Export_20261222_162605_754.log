@@ -1,0 +1,267 @@
+﻿-------------------------------------
+Beginning Export of Source Files
+Vereinsverwaltung_Förderverein_1.0.16.accdb
+VCS Version 5.0.1
+Export Format: 5.0.0
+Full Path: C:\Users\John\Documents\Vereinsverwaltung_Förderverein_1.0.16.accdb
+Export Folder: C:\Users\John\Documents\Vereinsverwaltung_Förderverein_1.0.16.accdb.src\
+22.12.2026 16:26:05
+Performing Full Export
+-------------------------------------
+Scanning source files...
+No db connections found in this database.
+No vbe forms found in this database.
+No proj properties found in this database.
+No saved specs found in this database.
+No modules found in this database.
+No commandbars found in this database.
+No shared images found in this database.
+No imex specs found in this database.
+No macros found in this database.
+No table data found in this database.
+No table data macros found in this database.
+No relations found in this database.
+No hidden attributes found in this database.
+-------------------------------------
+Exporting project...            Vereinsverwaltung_Förderverein_1.0.16.accdb
+[1]
+-------------------------------------
+Exporting vb project...         Vereinsverwaltung_Förderverein
+[1]
+-------------------------------------
+Exporting vbe references...     stdole
+[2]
+-------------------------------------
+Exporting themes...             Office
+[1]
+-------------------------------------
+Exporting db properties...      Database Properties (DAO)
+[50]
+-------------------------------------
+Exporting tables...             tbl_AuditLog
+    Sanitized in 0,006 seconds.
+  tbl_AuditLog (SQL)
+  tbl_Ausscheidungsgründe
+    Sanitized in 0,003 seconds.
+  tbl_Ausscheidungsgründe (SQL)
+  tbl_ErrorLog
+    Sanitized in 0,006 seconds.
+  tbl_ErrorLog (SQL)
+  tbl_Geschlecht
+    Sanitized in 0,003 seconds.
+  tbl_Geschlecht (SQL)
+  tbl_Länder
+    Sanitized in 0,003 seconds.
+  tbl_Länder (SQL)
+  tbl_Mitglied_Adressen
+    Sanitized in 0,007 seconds.
+  tbl_Mitglied_Adressen (SQL)
+  tbl_Mitglied_Ansprechpartner
+    Sanitized in 0,006 seconds.
+  tbl_Mitglied_Ansprechpartner (SQL)
+  tbl_Mitglied_Beiträge
+    Sanitized in 0,005 seconds.
+  tbl_Mitglied_Beiträge (SQL)
+  tbl_Mitglieder
+    Sanitized in 0,011 seconds.
+  tbl_Mitglieder (SQL)
+  tbl_Mitgliedsgruppen
+    Sanitized in 0,004 seconds.
+  tbl_Mitgliedsgruppen (SQL)
+  tbl_Mitgliedstypen
+    Sanitized in 0,003 seconds.
+  tbl_Mitgliedstypen (SQL)
+  tbl_Status
+    Sanitized in 0,002 seconds.
+  tbl_Status (SQL)
+  tbl_Zuwendungen
+    Sanitized in 0,004 seconds.
+  tbl_Zuwendungen (SQL)
+  tbl_Zuwendungsarten
+    Sanitized in 0,001 seconds.
+  tbl_Zuwendungsarten (SQL)
+  tbl_Zuwendungsbestätigungen
+    Sanitized in 0,005 seconds.
+  tbl_Zuwendungsbestätigungen (SQL)
+[15]
+-------------------------------------
+Exporting queries...            qry_Adresshistorie
+  qry_Adresshistorie
+  qry_Aktive_Mitglieder
+  qry_Aktive_Mitglieder
+  qry_Ansprechpartner_Pro_Mitglied
+  qry_Ansprechpartner_Pro_Mitglied
+  qry_AuditLog_Änderungen
+  qry_AuditLog_Änderungen
+  qry_Ausgetreten_Mitglieder
+  qry_Ausgetreten_Mitglieder
+  qry_Beiträge
+  qry_Beiträge
+  qry_Beiträge_Abrechnung_Monatlich
+  qry_Beiträge_Abrechnung_Monatlich
+  qry_Beiträge_Bezahlt
+  qry_Beiträge_Bezahlt
+  qry_Beiträge_Nach_Jahr
+  qry_Beiträge_Nach_Jahr
+  qry_Beiträge_Offen
+  qry_Beiträge_Offen
+  qry_Beiträge_Pro_Mitglied
+  qry_Beiträge_Pro_Mitglied
+  qry_Fehlerlog_Pro_Benutzer
+  qry_Fehlerlog_Pro_Benutzer
+  qry_Fehlerlog_Übersicht
+  qry_Fehlerlog_Übersicht
+  qry_Jahresstatistik
+  qry_Jahresstatistik
+  qry_Kündigungen_Bevorstehend
+  qry_Kündigungen_Bevorstehend
+  qry_Mitglieder_Gekündigt
+  qry_Mitglieder_Gekündigt
+  qry_Mitglieder_Mit_Adressen
+  qry_Mitglieder_Mit_Adressen
+  qry_Mitglieder_Nach_Mitgliedsgruppe
+  qry_Mitglieder_Nach_Mitgliedsgruppe
+  qry_Mitgliedstyp_Statistik
+  qry_Mitgliedstyp_Statistik
+  qry_Spenden
+  qry_Spenden
+  qry_Zuwendungen_Monat
+  qry_Zuwendungen_Monat
+  qry_Zuwendungen_Nach_Art
+  qry_Zuwendungen_Nach_Art
+  qry_Zuwendungsbestätigungen_Nach_Jahr
+  qry_Zuwendungsbestätigungen_Nach_Jahr
+  qry_Zuwendungsbestätigungen_Pro_Mitglied
+  qry_Zuwendungsbestätigungen_Pro_Mitglied
+  tbl_Zuwendungen Abfrage
+  tbl_Zuwendungen Abfrage
+[25]
+-------------------------------------
+Exporting forms...              frmMitgliedBearbeiten
+    Sanitized in 0,007 seconds.
+  frmAdressen
+    Sanitized in 0,012 seconds.
+  frmEingangsübersicht
+    Sanitized in 0,027 seconds.
+  frmÜbersicht
+    Sanitized in 0,008 seconds.
+  frmZuwendungNachDatum
+    Sanitized in 0,013 seconds.
+  frmGesamtbetrag
+    Sanitized in 0,006 seconds.
+  frmMitgliedschaftBeenden
+    Sanitized in 0,012 seconds.
+  frmUnterMitgliedÄndern
+    Sanitized in 0,022 seconds.
+  frmMitgliedsdatenÄndern
+    Sanitized in 0,006 seconds.
+  subfrmMitgliedAdressen
+    Sanitized in 0,017 seconds.
+  frmUnterMitgliedKorrektur
+    Sanitized in 0,020 seconds.
+  frmBeitragZuwendung
+    Sanitized in 0,008 seconds.
+  frmMitglieder
+    Sanitized in 0,024 seconds.
+  frmAbfragen
+    Sanitized in 0,007 seconds.
+[14]
+-------------------------------------
+Exporting reports...            rpt_Mitgliederliste
+    Sanitized in 0,015 seconds.
+  rpt_Zuwendungsaufstellung
+    Sanitized in 0,018 seconds.
+[2]
+-------------------------------------
+Exporting doc properties...     Database Documents
+[2]
+-------------------------------------
+Exporting nav pane groups...    Groups
+[1]
+-------------------------------------
+Done. (7,08 seconds)
+--------------------------------------------------
+                PERFORMANCE REPORTS
+--------------------------------------------------
+Category                      Count     Seconds
+--------------------------------------------------
+Forms                         14        2,35
+Queries                       25        1,90
+Tables                        15        1,46
+DB Properties                 50        0,29
+Reports                       2         0,27
+Project                       1         0,08
+VBE References                2         0,08
+Nav Pane Groups               1         0,07
+VB Project                    1         0,06
+Themes                        1         0,06
+Doc Properties                2         0,05
+CommandBars                   0         0,05
+Table Data Macros             0         0,02
+DB Connections                0         0,01
+Shared Images                 0         0,01
+IMEX Specs                    0         0,00
+Proj Properties               0         0,00
+Table Data                    0         0,00
+Hidden Attributes             0         0,00
+Relations                     0         0,00
+VBE Forms                     0         0,00
+Modules                       0         0,00
+Saved Specs                   0         0,00
+Macros                        0         0,00
+--------------------------------------------------
+TOTALS:                       114       6,77
+--------------------------------------------------
+
+--------------------------------------------------
+Operations                    Count     Seconds
+--------------------------------------------------
+Convert to JSON               62        1,16
+App.ExportXML()               15        0,76
+App.SaveAsText()              16        0,61
+Format SQL                    25        0,57
+Read File Bytes               57        0,43
+Console Updates               18        0,33
+Sanitize File                 16        0,22
+Get File Property Hash        63        0,22
+Write File                    119       0,18
+Scan DB Objects               1         0,18
+Get Modified Date             184       0,16
+Reconstruct SQL               25        0,13
+Verify Path                   176       0,07
+Compute SHA256                225       0,05
+Read File                     33        0,04
+Read MSysQueries              25        0,04
+Format XML                    14        0,04
+Delete File                   32        0,04
+Save Table SQL                15        0,03
+Parse LvProp                  25        0,03
+Get @Folder Annotation        32        0,03
+Read MSysObjects              25        0,03
+Sanitize XML                  15        0,03
+Increment Progress            3         0,03
+Read File DevMode             16        0,02
+Check for linked table        15        0,01
+Write JSON                    25        0,01
+Get VBA Hash                  16        0,01
+Cache Back-End Connections    1         0,01
+Quick Count Files             1         0,01
+Format XML (alt)              1         0,01
+Write SQL                     25        0,01
+Parse JSON                    2         0,00
+Sanitize VBA Code             14        0,00
+Quick Count Objects           1         0,00
+Export Theme                  1         0,00
+File Pattern Exists (API)     14        0,00
+Parse LvExtra                 21        0,00
+Clear Orphaned Files          9         0,00
+Clear Files by Ext            10        0,00
+Close Open Objects            1         0,00
+Scan Folder Contents (API)    2         0,00
+modFileAccess.GetUncPath      1         0,00
+--------------------------------------------------
+Other Operations                        1,57
+TOTAL RUNTIME:                          7,08
+--------------------------------------------------
+
+

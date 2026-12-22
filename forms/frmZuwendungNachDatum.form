@@ -1,0 +1,577 @@
+﻿Version =20
+VersionRequired =20
+Begin Form
+    AutoCenter = NotDefault
+    DividingLines = NotDefault
+    AllowDesignChanges = NotDefault
+    DefaultView =2
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    GridY =10
+    Width =10209
+    DatasheetFontHeight =11
+    ItemSuffix =27
+    Right =50000
+    Bottom =50000
+    RecSrcDt = Begin
+        0xba0e86c0b59ce640
+    End
+    RecordSource ="tbl_Zuwendungen"
+    Caption ="frmZuwendungNachDatum"
+    DatasheetFontName ="Calibri"
+    FilterOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =15921906
+    DatasheetGridlinesColor12 =0
+    FitToScreen =1
+    DatasheetBackThemeColorIndex =1
+    BorderThemeColorIndex =3
+    ThemeFontIndex =1
+    ForeThemeColorIndex =0
+    AlternateBackThemeColorIndex =1
+    AlternateBackShade =95.0
+    Begin
+        Begin Label
+            BackStyle =0
+            FontSize =11
+            FontName ="Calibri"
+            ThemeFontIndex =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =0
+            BorderTint =50.0
+            ForeThemeColorIndex =0
+            ForeTint =50.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin TextBox
+            AddColon = NotDefault
+            FELineBreak = NotDefault
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            FontName ="Calibri"
+            AsianLineBreak =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =1
+            BorderShade =65.0
+            ThemeFontIndex =1
+            ForeThemeColorIndex =0
+            ForeTint =75.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin FormHeader
+            Height =1026
+            Name ="Formularkopf"
+            AutoHeight =1
+            AlternateBackThemeColorIndex =1
+            AlternateBackShade =95.0
+            BackThemeColorIndex =2
+            BackTint =20.0
+            Begin
+                Begin Label
+                    OverlapFlags =85
+                    Left =57
+                    Top =57
+                    Width =5436
+                    Height =969
+                    FontSize =20
+                    BorderColor =8355711
+                    ForeColor =8355711
+                    Name ="Bezeichnungsfeld20"
+                    Caption ="frmZuwendungNachDatum"
+                    GridlineColor =10921638
+                    LayoutCachedLeft =57
+                    LayoutCachedTop =57
+                    LayoutCachedWidth =5493
+                    LayoutCachedHeight =1026
+                End
+            End
+        End
+        Begin Section
+            Height =7370
+            Name ="Detailbereich"
+            AlternateBackThemeColorIndex =1
+            AlternateBackShade =95.0
+            BackThemeColorIndex =1
+            Begin
+                Begin TextBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =2833
+                    Top =1984
+                    Height =315
+                    ColumnWidth =1701
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="ZuwendungID"
+                    ControlSource ="ZuwendungID"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =2833
+                    LayoutCachedTop =1984
+                    LayoutCachedWidth =4534
+                    LayoutCachedHeight =2299
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Left =283
+                            Top =1984
+                            Width =2460
+                            Height =330
+                            BorderColor =8355711
+                            ForeColor =8355711
+                            Name ="ZuwendungID_Bezeichnungsfeld"
+                            Caption ="ZuwendungID"
+                            GridlineColor =10921638
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =1984
+                            LayoutCachedWidth =2743
+                            LayoutCachedHeight =2314
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =2833
+                    Top =2383
+                    Width =1530
+                    Height =330
+                    ColumnWidth =1530
+                    TabIndex =1
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="MitgliedID"
+                    ControlSource ="MitgliedID"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =2833
+                    LayoutCachedTop =2383
+                    LayoutCachedWidth =4363
+                    LayoutCachedHeight =2713
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Left =283
+                            Top =2383
+                            Width =2460
+                            Height =330
+                            BorderColor =8355711
+                            ForeColor =8355711
+                            Name ="MitgliedID_Bezeichnungsfeld"
+                            Caption ="MitgliedID"
+                            GridlineColor =10921638
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =2383
+                            LayoutCachedWidth =2743
+                            LayoutCachedHeight =2713
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =2833
+                    Top =2782
+                    Width =3660
+                    Height =330
+                    ColumnWidth =3000
+                    TabIndex =2
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="Betrag"
+                    ControlSource ="Betrag"
+                    Format ="#,##0.00 €;-#,##0.00 €"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =2833
+                    LayoutCachedTop =2782
+                    LayoutCachedWidth =6493
+                    LayoutCachedHeight =3112
+                    CurrencySymbol ="€"
+                    ColLCID =6153
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Left =283
+                            Top =2782
+                            Width =2460
+                            Height =330
+                            BorderColor =8355711
+                            ForeColor =8355711
+                            Name ="Betrag_Bezeichnungsfeld"
+                            Caption ="Betrag"
+                            GridlineColor =10921638
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =2782
+                            LayoutCachedWidth =2743
+                            LayoutCachedHeight =3112
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =2833
+                    Top =3181
+                    Width =2940
+                    Height =330
+                    ColumnWidth =2940
+                    TabIndex =3
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="Eingangsdatum"
+                    ControlSource ="Eingangsdatum"
+                    Format ="General Date"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =2833
+                    LayoutCachedTop =3181
+                    LayoutCachedWidth =5773
+                    LayoutCachedHeight =3511
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Left =283
+                            Top =3181
+                            Width =2460
+                            Height =330
+                            BorderColor =8355711
+                            ForeColor =8355711
+                            Name ="Eingangsdatum_Bezeichnungsfeld"
+                            Caption ="Eingangsdatum"
+                            GridlineColor =10921638
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =3181
+                            LayoutCachedWidth =2743
+                            LayoutCachedHeight =3511
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =2833
+                    Top =3580
+                    Width =3660
+                    Height =330
+                    ColumnWidth =3000
+                    TabIndex =4
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="Zahlungsmethode"
+                    ControlSource ="Zahlungsmethode"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =2833
+                    LayoutCachedTop =3580
+                    LayoutCachedWidth =6493
+                    LayoutCachedHeight =3910
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Left =283
+                            Top =3580
+                            Width =2460
+                            Height =330
+                            BorderColor =8355711
+                            ForeColor =8355711
+                            Name ="Zahlungsmethode_Bezeichnungsfeld"
+                            Caption ="Zahlungsmethode"
+                            GridlineColor =10921638
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =3580
+                            LayoutCachedWidth =2743
+                            LayoutCachedHeight =3910
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =2833
+                    Top =3979
+                    Width =2460
+                    Height =330
+                    ColumnWidth =2460
+                    TabIndex =5
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="Status"
+                    ControlSource ="Status"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =2833
+                    LayoutCachedTop =3979
+                    LayoutCachedWidth =5293
+                    LayoutCachedHeight =4309
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Left =283
+                            Top =3979
+                            Width =2460
+                            Height =330
+                            BorderColor =8355711
+                            ForeColor =8355711
+                            Name ="Status_Bezeichnungsfeld"
+                            Caption ="Status"
+                            GridlineColor =10921638
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =3979
+                            LayoutCachedWidth =2743
+                            LayoutCachedHeight =4309
+                        End
+                    End
+                End
+                Begin TextBox
+                    EnterKeyBehavior = NotDefault
+                    ScrollBars =2
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =2833
+                    Top =4378
+                    Width =7260
+                    Height =1140
+                    ColumnWidth =3000
+                    TabIndex =6
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="Anmerkungen"
+                    ControlSource ="Anmerkungen"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =2833
+                    LayoutCachedTop =4378
+                    LayoutCachedWidth =10093
+                    LayoutCachedHeight =5518
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Left =283
+                            Top =4378
+                            Width =2460
+                            Height =330
+                            BorderColor =8355711
+                            ForeColor =8355711
+                            Name ="Anmerkungen_Bezeichnungsfeld"
+                            Caption ="Anmerkungen"
+                            GridlineColor =10921638
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =4378
+                            LayoutCachedWidth =2743
+                            LayoutCachedHeight =4708
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =2833
+                    Top =5632
+                    Width =2940
+                    Height =330
+                    ColumnWidth =2940
+                    TabIndex =7
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="Created Date"
+                    ControlSource ="Created Date"
+                    Format ="General Date"
+                    EventProcPrefix ="Created_Date"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =2833
+                    LayoutCachedTop =5632
+                    LayoutCachedWidth =5773
+                    LayoutCachedHeight =5962
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Left =283
+                            Top =5632
+                            Width =2460
+                            Height =330
+                            BorderColor =8355711
+                            ForeColor =8355711
+                            Name ="Created Date_Bezeichnungsfeld"
+                            Caption ="Created Date"
+                            EventProcPrefix ="Created_Date_Bezeichnungsfeld"
+                            GridlineColor =10921638
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =5632
+                            LayoutCachedWidth =2743
+                            LayoutCachedHeight =5962
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =2833
+                    Top =6031
+                    Width =2460
+                    Height =330
+                    ColumnWidth =2460
+                    TabIndex =8
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="Lfd_Nr"
+                    ControlSource ="Lfd_Nr"
+                    StatusBarText ="Laufende Nummerierung"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =2833
+                    LayoutCachedTop =6031
+                    LayoutCachedWidth =5293
+                    LayoutCachedHeight =6361
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Left =283
+                            Top =6031
+                            Width =2460
+                            Height =330
+                            BorderColor =8355711
+                            ForeColor =8355711
+                            Name ="Lfd_Nr_Bezeichnungsfeld"
+                            Caption ="Lfd_Nr"
+                            GridlineColor =10921638
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =6031
+                            LayoutCachedWidth =2743
+                            LayoutCachedHeight =6361
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =2833
+                    Top =6430
+                    Width =3660
+                    Height =330
+                    ColumnWidth =3000
+                    TabIndex =9
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="Zuwendungsart"
+                    ControlSource ="Zuwendungsart"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =2833
+                    LayoutCachedTop =6430
+                    LayoutCachedWidth =6493
+                    LayoutCachedHeight =6760
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Left =283
+                            Top =6430
+                            Width =2460
+                            Height =330
+                            BorderColor =8355711
+                            ForeColor =8355711
+                            Name ="Zuwendungsart_Bezeichnungsfeld"
+                            Caption ="Zuwendungsart"
+                            GridlineColor =10921638
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =6430
+                            LayoutCachedWidth =2743
+                            LayoutCachedHeight =6760
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =2834
+                    Top =283
+                    Width =1531
+                    Height =315
+                    TabIndex =10
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="cmdDatum"
+                    Format ="Short Date"
+                    OnClick ="[Event Procedure]"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =2834
+                    LayoutCachedTop =283
+                    LayoutCachedWidth =4365
+                    LayoutCachedHeight =598
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Left =338
+                            Top =283
+                            Width =1485
+                            Height =315
+                            BorderColor =8355711
+                            ForeColor =8355711
+                            Name ="lblDatum"
+                            Caption ="Datum"
+                            GridlineColor =10921638
+                            LayoutCachedLeft =338
+                            LayoutCachedTop =283
+                            LayoutCachedWidth =1823
+                            LayoutCachedHeight =598
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =2834
+                    Top =907
+                    Height =315
+                    TabIndex =11
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="Gesamtbetrag"
+                    Format ="#,##0.00 €;-#,##0.00 €"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =2834
+                    LayoutCachedTop =907
+                    LayoutCachedWidth =4535
+                    LayoutCachedHeight =1222
+                    CurrencySymbol ="€"
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Left =338
+                            Top =907
+                            Width =1485
+                            Height =315
+                            BorderColor =8355711
+                            ForeColor =8355711
+                            Name ="lblGesamtbetrag"
+                            Caption ="Gesamtbetrag"
+                            GridlineColor =10921638
+                            LayoutCachedLeft =338
+                            LayoutCachedTop =907
+                            LayoutCachedWidth =1823
+                            LayoutCachedHeight =1222
+                        End
+                    End
+                End
+            End
+        End
+        Begin FormFooter
+            Height =0
+            Name ="Formularfuß"
+            AutoHeight =1
+            AlternateBackThemeColorIndex =1
+            AlternateBackShade =95.0
+            BackThemeColorIndex =1
+        End
+    End
+End
+CodeBehindForm
+' See "frmZuwendungNachDatum.cls"

@@ -1,0 +1,321 @@
+﻿Version =20
+VersionRequired =20
+Begin Form
+    AutoCenter = NotDefault
+    DividingLines = NotDefault
+    AllowDesignChanges = NotDefault
+    DefaultView =0
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    GridY =10
+    Width =6609
+    DatasheetFontHeight =11
+    ItemSuffix =17
+    Right =50000
+    Bottom =50000
+    RecSrcDt = Begin
+        0x4daaf20cb69ce640
+    End
+    RecordSource ="tbl_Zuwendungen"
+    Caption ="frmGesamtbetrag"
+    DatasheetFontName ="Calibri"
+    OnLoad ="[Event Procedure]"
+    FilterOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =15921906
+    DatasheetGridlinesColor12 =0
+    FitToScreen =1
+    DatasheetBackThemeColorIndex =1
+    BorderThemeColorIndex =3
+    ThemeFontIndex =1
+    ForeThemeColorIndex =0
+    AlternateBackThemeColorIndex =1
+    AlternateBackShade =95.0
+    Begin
+        Begin Label
+            BackStyle =0
+            FontSize =11
+            FontName ="Calibri"
+            ThemeFontIndex =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =0
+            BorderTint =50.0
+            ForeThemeColorIndex =0
+            ForeTint =50.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin CommandButton
+            Width =1701
+            Height =283
+            FontSize =11
+            FontWeight =400
+            FontName ="Calibri"
+            ForeThemeColorIndex =0
+            ForeTint =75.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+            UseTheme =1
+            Shape =1
+            Gradient =12
+            BackThemeColorIndex =4
+            BackTint =60.0
+            BorderLineStyle =0
+            BorderThemeColorIndex =4
+            BorderTint =60.0
+            ThemeFontIndex =1
+            HoverThemeColorIndex =4
+            HoverTint =40.0
+            PressedThemeColorIndex =4
+            PressedShade =75.0
+            HoverForeThemeColorIndex =0
+            HoverForeTint =75.0
+            PressedForeThemeColorIndex =0
+            PressedForeTint =75.0
+        End
+        Begin TextBox
+            AddColon = NotDefault
+            FELineBreak = NotDefault
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            FontName ="Calibri"
+            AsianLineBreak =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =1
+            BorderShade =65.0
+            ThemeFontIndex =1
+            ForeThemeColorIndex =0
+            ForeTint =75.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin ComboBox
+            AddColon = NotDefault
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            FontName ="Calibri"
+            AllowValueListEdits =1
+            InheritValueList =1
+            ThemeFontIndex =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =1
+            BorderShade =65.0
+            ForeThemeColorIndex =2
+            ForeShade =50.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin FormHeader
+            Height =1026
+            Name ="Formularkopf"
+            AutoHeight =1
+            AlternateBackThemeColorIndex =1
+            AlternateBackShade =95.0
+            BackThemeColorIndex =2
+            BackTint =20.0
+            Begin
+                Begin Label
+                    OverlapFlags =85
+                    Left =57
+                    Top =57
+                    Width =3600
+                    Height =969
+                    FontSize =20
+                    BorderColor =8355711
+                    ForeColor =8355711
+                    Name ="Bezeichnungsfeld8"
+                    Caption ="frmGesamtbetrag"
+                    GridlineColor =10921638
+                    LayoutCachedLeft =57
+                    LayoutCachedTop =57
+                    LayoutCachedWidth =3657
+                    LayoutCachedHeight =1026
+                End
+            End
+        End
+        Begin Section
+            Height =4195
+            Name ="Detailbereich"
+            AlternateBackThemeColorIndex =1
+            AlternateBackShade =95.0
+            BackThemeColorIndex =1
+            Begin
+                Begin TextBox
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =2957
+                    Top =1360
+                    Width =2268
+                    Height =450
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="txtGesamtbetrag"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =2957
+                    LayoutCachedTop =1360
+                    LayoutCachedWidth =5225
+                    LayoutCachedHeight =1810
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Left =566
+                            Top =1417
+                            Width =1275
+                            Height =315
+                            BorderColor =8355711
+                            ForeColor =8355711
+                            Name ="lblGesamtbetrag"
+                            Caption ="Gesamtbetrag"
+                            GridlineColor =10921638
+                            LayoutCachedLeft =566
+                            LayoutCachedTop =1417
+                            LayoutCachedWidth =1841
+                            LayoutCachedHeight =1732
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =3002
+                    Top =793
+                    Height =315
+                    TabIndex =1
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="Jahr"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =3002
+                    LayoutCachedTop =793
+                    LayoutCachedWidth =4703
+                    LayoutCachedHeight =1108
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Left =566
+                            Top =793
+                            Width =1425
+                            Height =315
+                            BorderColor =8355711
+                            ForeColor =8355711
+                            Name ="lblJahr"
+                            Caption ="Jahr"
+                            GridlineColor =10921638
+                            LayoutCachedLeft =566
+                            LayoutCachedTop =793
+                            LayoutCachedWidth =1991
+                            LayoutCachedHeight =1108
+                        End
+                    End
+                End
+                Begin ComboBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    ListWidth =1440
+                    Left =3004
+                    Top =170
+                    Width =1191
+                    Height =315
+                    TabIndex =2
+                    BorderColor =10921638
+                    ForeColor =3484194
+                    Name ="Kategorie"
+                    ControlSource ="Zuwendungsart"
+                    RowSourceType ="Table/Query"
+                    RowSource ="SELECT [tbl_Zuwendungsarten].[Zuwendungsart] FROM tbl_Zuwendungsarten; "
+                    ColumnWidths ="1440"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =3004
+                    LayoutCachedTop =170
+                    LayoutCachedWidth =4195
+                    LayoutCachedHeight =485
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Left =566
+                            Top =227
+                            Width =1695
+                            Height =320
+                            BorderColor =8355711
+                            ForeColor =8355711
+                            Name ="lblKategorie"
+                            Caption ="Kategorie"
+                            GridlineColor =10921638
+                            LayoutCachedLeft =566
+                            LayoutCachedTop =227
+                            LayoutCachedWidth =2261
+                            LayoutCachedHeight =547
+                        End
+                    End
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =566
+                    Top =2834
+                    Width =1419
+                    Height =852
+                    TabIndex =3
+                    ForeColor =4210752
+                    Name ="cmdBerechnenGesamtbetrag"
+                    Caption ="Berechnen Gesamtbetrag"
+                    OnClick ="[Event Procedure]"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =566
+                    LayoutCachedTop =2834
+                    LayoutCachedWidth =1985
+                    LayoutCachedHeight =3686
+                    BackColor =14461583
+                    BorderColor =14461583
+                    HoverColor =15189940
+                    PressedColor =9917743
+                    HoverForeColor =4210752
+                    PressedForeColor =4210752
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =3968
+                    Top =2834
+                    Width =1131
+                    Height =733
+                    TabIndex =4
+                    ForeColor =4210752
+                    Name ="cmdZurück"
+                    Caption ="Zurück"
+                    OnClick ="[Event Procedure]"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =3968
+                    LayoutCachedTop =2834
+                    LayoutCachedWidth =5099
+                    LayoutCachedHeight =3567
+                    BackColor =14461583
+                    BorderColor =14461583
+                    HoverColor =15189940
+                    PressedColor =9917743
+                    HoverForeColor =4210752
+                    PressedForeColor =4210752
+                End
+            End
+        End
+        Begin FormFooter
+            Height =0
+            Name ="Formularfuß"
+            AutoHeight =1
+            AlternateBackThemeColorIndex =1
+            AlternateBackShade =95.0
+            BackThemeColorIndex =1
+        End
+    End
+End
+CodeBehindForm
+' See "frmGesamtbetrag.cls"

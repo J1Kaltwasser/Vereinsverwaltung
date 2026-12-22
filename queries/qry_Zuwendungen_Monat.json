@@ -1,0 +1,9 @@
+﻿{
+  "Info": {
+    "Class": "clsDbQuery",
+    "Description": "qry_Zuwendungen_Monat"
+  },
+  "Items": {
+    "QueryType": 0
+  }
+}

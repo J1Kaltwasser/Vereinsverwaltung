@@ -1,0 +1,9 @@
+﻿{
+  "Info": {
+    "Class": "clsDbQuery",
+    "Description": "qry_Zuwendungen_Nach_Art"
+  },
+  "Items": {
+    "QueryType": 0
+  }
+}

@@ -1,0 +1,236 @@
+﻿Version =20
+VersionRequired =20
+Begin Form
+    DividingLines = NotDefault
+    AllowDesignChanges = NotDefault
+    DefaultView =0
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    GridY =10
+    Width =6994
+    DatasheetFontHeight =11
+    ItemSuffix =4
+    Right =50000
+    Bottom =50000
+    RecSrcDt = Begin
+        0x4c5e4f37759de640
+    End
+    DatasheetFontName ="Calibri"
+    FilterOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =15921906
+    DatasheetGridlinesColor12 =0
+    FitToScreen =1
+    DatasheetBackThemeColorIndex =1
+    BorderThemeColorIndex =3
+    ThemeFontIndex =1
+    ForeThemeColorIndex =0
+    AlternateBackThemeColorIndex =1
+    AlternateBackShade =95.0
+    Begin
+        Begin Label
+            BackStyle =0
+            FontSize =11
+            FontName ="Calibri"
+            ThemeFontIndex =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =0
+            BorderTint =50.0
+            ForeThemeColorIndex =0
+            ForeTint =50.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin CommandButton
+            Width =1701
+            Height =283
+            FontSize =11
+            FontWeight =400
+            FontName ="Calibri"
+            ForeThemeColorIndex =0
+            ForeTint =75.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+            UseTheme =1
+            Shape =1
+            Gradient =12
+            BackThemeColorIndex =4
+            BackTint =60.0
+            BorderLineStyle =0
+            BorderThemeColorIndex =4
+            BorderTint =60.0
+            ThemeFontIndex =1
+            HoverThemeColorIndex =4
+            HoverTint =40.0
+            PressedThemeColorIndex =4
+            PressedShade =75.0
+            HoverForeThemeColorIndex =0
+            HoverForeTint =75.0
+            PressedForeThemeColorIndex =0
+            PressedForeTint =75.0
+        End
+        Begin FormHeader
+            Height =1134
+            Name ="Formularkopf"
+            AutoHeight =1
+            AlternateBackThemeColorIndex =1
+            AlternateBackShade =95.0
+            BackThemeColorIndex =2
+            BackTint =20.0
+        End
+        Begin Section
+            Height =5159
+            Name ="Detailbereich"
+            AlternateBackThemeColorIndex =1
+            AlternateBackShade =95.0
+            BackThemeColorIndex =1
+            Begin
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =1077
+                    Top =226
+                    Width =2991
+                    Height =397
+                    FontSize =14
+                    FontWeight =600
+                    BorderColor =8355711
+                    ForeColor =8355711
+                    Name ="Label1"
+                    Caption ="Was möchten Sie tun?"
+                    GridlineColor =10921638
+                    LayoutCachedLeft =1077
+                    LayoutCachedTop =226
+                    LayoutCachedWidth =4068
+                    LayoutCachedHeight =623
+                End
+                Begin Label
+                    OverlapFlags =85
+                    Left =1077
+                    Top =850
+                    Width =4644
+                    Height =278
+                    BorderColor =8355711
+                    ForeColor =8355711
+                    Name ="Label2"
+                    Caption ="Bitte wählen Sie!"
+                    GridlineColor =10921638
+                    LayoutCachedLeft =1077
+                    LayoutCachedTop =850
+                    LayoutCachedWidth =5721
+                    LayoutCachedHeight =1128
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =566
+                    Top =1700
+                    Width =3411
+                    Height =340
+                    ForeColor =4210752
+                    Name ="optNeuMitglied"
+                    Caption ="⊕ Neues Mitglied anlegen"
+                    OnClick ="[Event Procedure]"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =566
+                    LayoutCachedTop =1700
+                    LayoutCachedWidth =3977
+                    LayoutCachedHeight =2040
+                    Alignment =1
+                    BackColor =14461583
+                    BorderColor =14461583
+                    HoverColor =15189940
+                    PressedColor =9917743
+                    HoverForeColor =4210752
+                    PressedForeColor =4210752
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =566
+                    Top =2891
+                    Width =3969
+                    Height =340
+                    TabIndex =1
+                    ForeColor =4210752
+                    Name ="optÄndern"
+                    Caption ="⊕ Mitgliedsdaten ändern oder korrigieren"
+                    OnClick ="[Event Procedure]"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =566
+                    LayoutCachedTop =2891
+                    LayoutCachedWidth =4535
+                    LayoutCachedHeight =3231
+                    Alignment =1
+                    BackColor =14461583
+                    BorderColor =14461583
+                    HoverColor =15189940
+                    PressedColor =9917743
+                    HoverForeColor =4210752
+                    PressedForeColor =4210752
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =566
+                    Top =4025
+                    Width =3573
+                    Height =340
+                    TabIndex =2
+                    ForeColor =4210752
+                    Name ="optBeenden"
+                    Caption ="⊕ Mitgliedschaft beenden"
+                    OnClick ="[Event Procedure]"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =566
+                    LayoutCachedTop =4025
+                    LayoutCachedWidth =4139
+                    LayoutCachedHeight =4365
+                    Alignment =1
+                    BackColor =14461583
+                    BorderColor =14461583
+                    HoverColor =15189940
+                    PressedColor =9917743
+                    HoverForeColor =4210752
+                    PressedForeColor =4210752
+                End
+            End
+        End
+        Begin FormFooter
+            Height =1248
+            Name ="Formularfuß"
+            AutoHeight =1
+            AlternateBackThemeColorIndex =1
+            AlternateBackShade =95.0
+            BackThemeColorIndex =1
+            Begin
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =623
+                    Top =113
+                    Width =1131
+                    Height =852
+                    ForeColor =4210752
+                    Name ="cmdZurück"
+                    Caption ="Zurück"
+                    OnClick ="[Event Procedure]"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =623
+                    LayoutCachedTop =113
+                    LayoutCachedWidth =1754
+                    LayoutCachedHeight =965
+                    BackColor =14461583
+                    BorderColor =14461583
+                    HoverColor =15189940
+                    PressedColor =9917743
+                    HoverForeColor =4210752
+                    PressedForeColor =4210752
+                End
+            End
+        End
+    End
+End
+CodeBehindForm
+' See "frmMitgliedBearbeiten.cls"

@@ -1,0 +1,244 @@
+﻿Version =20
+VersionRequired =20
+Begin Form
+    DividingLines = NotDefault
+    AllowDesignChanges = NotDefault
+    DefaultView =0
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    GridY =10
+    Width =6994
+    DatasheetFontHeight =11
+    ItemSuffix =10
+    Right =50000
+    Bottom =50000
+    RecSrcDt = Begin
+        0xfbbeb98cd59de640
+    End
+    RecordSource ="tbl_Mitglied_Adressen"
+    DatasheetFontName ="Calibri"
+    FilterOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =15921906
+    DatasheetGridlinesColor12 =0
+    FitToScreen =1
+    DatasheetBackThemeColorIndex =1
+    BorderThemeColorIndex =3
+    ThemeFontIndex =1
+    ForeThemeColorIndex =0
+    AlternateBackThemeColorIndex =1
+    AlternateBackShade =95.0
+    Begin
+        Begin Label
+            BackStyle =0
+            FontSize =11
+            FontName ="Calibri"
+            ThemeFontIndex =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =0
+            BorderTint =50.0
+            ForeThemeColorIndex =0
+            ForeTint =50.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin TextBox
+            AddColon = NotDefault
+            FELineBreak = NotDefault
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            FontName ="Calibri"
+            AsianLineBreak =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =1
+            BorderShade =65.0
+            ThemeFontIndex =1
+            ForeThemeColorIndex =0
+            ForeTint =75.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin Section
+            Height =5952
+            Name ="Detailbereich"
+            AutoHeight =1
+            AlternateBackThemeColorIndex =1
+            AlternateBackShade =95.0
+            BackThemeColorIndex =1
+            Begin
+                Begin TextBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =2267
+                    Top =566
+                    Height =315
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="txtMitgliedsnummer"
+                    ControlSource ="tbl_Mitglied_Adressen.MitgliedID"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =2267
+                    LayoutCachedTop =566
+                    LayoutCachedWidth =3968
+                    LayoutCachedHeight =881
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Top =566
+                            Width =1875
+                            Height =315
+                            BorderColor =8355711
+                            ForeColor =8355711
+                            Name ="lblMitgliedsnummer"
+                            Caption ="Mitgliedsnummer:"
+                            GridlineColor =10921638
+                            LayoutCachedTop =566
+                            LayoutCachedWidth =1875
+                            LayoutCachedHeight =881
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =1700
+                    Top =1133
+                    Height =315
+                    TabIndex =1
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="txtHausnummer"
+                    ControlSource ="tbl_Mitglied_Adressen.Hausnummer"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =1700
+                    LayoutCachedTop =1133
+                    LayoutCachedWidth =3401
+                    LayoutCachedHeight =1448
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =1700
+                    Top =1700
+                    Height =315
+                    TabIndex =2
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="txtStraße"
+                    ControlSource ="tbl_Mitglied_Adressen.Straße"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =1700
+                    LayoutCachedTop =1700
+                    LayoutCachedWidth =3401
+                    LayoutCachedHeight =2015
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Top =1700
+                            Width =960
+                            Height =315
+                            BorderColor =8355711
+                            ForeColor =8355711
+                            Name ="lblStraße"
+                            Caption ="Straße:"
+                            GridlineColor =10921638
+                            LayoutCachedTop =1700
+                            LayoutCachedWidth =960
+                            LayoutCachedHeight =2015
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =1700
+                    Top =2324
+                    Height =315
+                    TabIndex =3
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="txtPLZ"
+                    ControlSource ="tbl_Mitglied_Adressen.PLZ"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =1700
+                    LayoutCachedTop =2324
+                    LayoutCachedWidth =3401
+                    LayoutCachedHeight =2639
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Top =2324
+                            Width =585
+                            Height =315
+                            BorderColor =8355711
+                            ForeColor =8355711
+                            Name ="lblPLZ"
+                            Caption ="PLZ:"
+                            GridlineColor =10921638
+                            LayoutCachedTop =2324
+                            LayoutCachedWidth =585
+                            LayoutCachedHeight =2639
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =1700
+                    Top =2891
+                    Height =315
+                    TabIndex =4
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="txtStadt"
+                    ControlSource ="tbl_Mitglied_Adressen.Stadt"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =1700
+                    LayoutCachedTop =2891
+                    LayoutCachedWidth =3401
+                    LayoutCachedHeight =3206
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Top =2891
+                            Width =585
+                            Height =315
+                            BorderColor =8355711
+                            ForeColor =8355711
+                            Name ="lblStadt"
+                            Caption ="Stadt:"
+                            GridlineColor =10921638
+                            LayoutCachedTop =2891
+                            LayoutCachedWidth =585
+                            LayoutCachedHeight =3206
+                        End
+                    End
+                End
+                Begin Label
+                    OverlapFlags =85
+                    Top =1133
+                    Width =1365
+                    Height =315
+                    BorderColor =8355711
+                    ForeColor =8355711
+                    Name ="lblHausnummer"
+                    Caption ="Hausnummer:"
+                    GridlineColor =10921638
+                    LayoutCachedTop =1133
+                    LayoutCachedWidth =1365
+                    LayoutCachedHeight =1448
+                End
+            End
+        End
+    End
+End
+CodeBehindForm
+' See "frmAdressen.cls"

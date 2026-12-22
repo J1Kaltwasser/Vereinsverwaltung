@@ -1,0 +1,5 @@
+﻿CREATE TABLE [tbl_Status] (
+  [Status] VARCHAR (50) CONSTRAINT [Index_A6EC0F19_3404_4483] UNIQUE CONSTRAINT [PrimaryKey] PRIMARY KEY UNIQUE NOT NULL,
+  [Beschreibung] LONGTEXT,
+  [IsAktiv] BIT
+)

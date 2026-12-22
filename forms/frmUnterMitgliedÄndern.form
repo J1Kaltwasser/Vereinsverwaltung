@@ -1,0 +1,718 @@
+﻿Version =20
+VersionRequired =20
+Begin Form
+    DividingLines = NotDefault
+    AllowDesignChanges = NotDefault
+    DefaultView =0
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    GridY =10
+    Width =11336
+    DatasheetFontHeight =11
+    ItemSuffix =42
+    Right =50000
+    Bottom =50000
+    RecSrcDt = Begin
+        0x68e62b45d69de640
+    End
+    RecordSource ="SELECT * FROM tbl_Mitglieder; "
+    DatasheetFontName ="Calibri"
+    OnLoad ="[Event Procedure]"
+    FilterOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =15921906
+    DatasheetGridlinesColor12 =0
+    FitToScreen =1
+    DatasheetBackThemeColorIndex =1
+    BorderThemeColorIndex =3
+    ThemeFontIndex =1
+    ForeThemeColorIndex =0
+    AlternateBackThemeColorIndex =1
+    AlternateBackShade =95.0
+    Begin
+        Begin Label
+            BackStyle =0
+            FontSize =11
+            FontName ="Calibri"
+            ThemeFontIndex =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =0
+            BorderTint =50.0
+            ForeThemeColorIndex =0
+            ForeTint =50.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin CommandButton
+            Width =1701
+            Height =283
+            FontSize =11
+            FontWeight =400
+            FontName ="Calibri"
+            ForeThemeColorIndex =0
+            ForeTint =75.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+            UseTheme =1
+            Shape =1
+            Gradient =12
+            BackThemeColorIndex =4
+            BackTint =60.0
+            BorderLineStyle =0
+            BorderThemeColorIndex =4
+            BorderTint =60.0
+            ThemeFontIndex =1
+            HoverThemeColorIndex =4
+            HoverTint =40.0
+            PressedThemeColorIndex =4
+            PressedShade =75.0
+            HoverForeThemeColorIndex =0
+            HoverForeTint =75.0
+            PressedForeThemeColorIndex =0
+            PressedForeTint =75.0
+        End
+        Begin CheckBox
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+            BorderThemeColorIndex =1
+            BorderShade =65.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin TextBox
+            AddColon = NotDefault
+            FELineBreak = NotDefault
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            FontName ="Calibri"
+            AsianLineBreak =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =1
+            BorderShade =65.0
+            ThemeFontIndex =1
+            ForeThemeColorIndex =0
+            ForeTint =75.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin ComboBox
+            AddColon = NotDefault
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            FontName ="Calibri"
+            AllowValueListEdits =1
+            InheritValueList =1
+            ThemeFontIndex =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =1
+            BorderShade =65.0
+            ForeThemeColorIndex =2
+            ForeShade =50.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin Subform
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+            BorderThemeColorIndex =1
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+            BorderShade =65.0
+            ShowPageHeaderAndPageFooter =1
+        End
+        Begin Section
+            CanGrow = NotDefault
+            Height =17309
+            Name ="Detailbereich"
+            AlternateBackThemeColorIndex =1
+            AlternateBackShade =95.0
+            BackThemeColorIndex =1
+            Begin
+                Begin Label
+                    OverlapFlags =85
+                    Left =566
+                    Top =226
+                    Width =3408
+                    Height =340
+                    FontSize =14
+                    FontWeight =600
+                    BorderColor =8355711
+                    ForeColor =8355711
+                    Name ="Label 1"
+                    Caption ="Mitgliedsdaten ändern"
+                    EventProcPrefix ="Label_1"
+                    GridlineColor =10921638
+                    LayoutCachedLeft =566
+                    LayoutCachedTop =226
+                    LayoutCachedWidth =3974
+                    LayoutCachedHeight =566
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =3401
+                    Top =963
+                    Width =1125
+                    Height =315
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="txtSucheMitgliedsnummer"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =3401
+                    LayoutCachedTop =963
+                    LayoutCachedWidth =4526
+                    LayoutCachedHeight =1278
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Left =566
+                            Top =963
+                            Width =2550
+                            Height =315
+                            BorderColor =8355711
+                            ForeColor =8355711
+                            Name ="Label"
+                            Caption ="Mitgliedsnummer suchen:"
+                            GridlineColor =10921638
+                            LayoutCachedLeft =566
+                            LayoutCachedTop =963
+                            LayoutCachedWidth =3116
+                            LayoutCachedHeight =1278
+                        End
+                    End
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =4705
+                    Top =963
+                    Width =1251
+                    TabIndex =1
+                    ForeColor =4210752
+                    Name ="cmdSuchen"
+                    Caption ="Suchen"
+                    OnClick ="[Event Procedure]"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =4705
+                    LayoutCachedTop =963
+                    LayoutCachedWidth =5956
+                    LayoutCachedHeight =1246
+                    BackColor =14461583
+                    BorderColor =14461583
+                    HoverColor =15189940
+                    PressedColor =9917743
+                    HoverForeColor =4210752
+                    PressedForeColor =4210752
+                End
+                Begin TextBox
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =2267
+                    Top =1757
+                    Width =1131
+                    Height =315
+                    TabIndex =2
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="txtMitgliedsnummer"
+                    ControlSource ="Mitgliedsnummer"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =2267
+                    LayoutCachedTop =1757
+                    LayoutCachedWidth =3398
+                    LayoutCachedHeight =2072
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Top =1757
+                            Width =2025
+                            Height =315
+                            BorderColor =8355711
+                            ForeColor =8355711
+                            Name ="lblMitgliedsnummer"
+                            Caption ="Mitgliedsnummer:"
+                            GridlineColor =10921638
+                            LayoutCachedTop =1757
+                            LayoutCachedWidth =2025
+                            LayoutCachedHeight =2072
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =1474
+                    Top =2267
+                    Height =315
+                    TabIndex =3
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="txtVorname"
+                    ControlSource ="Vorname"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =1474
+                    LayoutCachedTop =2267
+                    LayoutCachedWidth =3175
+                    LayoutCachedHeight =2582
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Top =2267
+                            Width =1200
+                            Height =315
+                            BorderColor =8355711
+                            ForeColor =8355711
+                            Name ="lblVorname"
+                            Caption ="Vorname:"
+                            GridlineColor =10921638
+                            LayoutCachedTop =2267
+                            LayoutCachedWidth =1200
+                            LayoutCachedHeight =2582
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =2267
+                    Top =2834
+                    Height =340
+                    TabIndex =4
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="txtNachname_Name"
+                    ControlSource ="Nachname_Name"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =2267
+                    LayoutCachedTop =2834
+                    LayoutCachedWidth =3968
+                    LayoutCachedHeight =3174
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Top =2834
+                            Width =1980
+                            Height =340
+                            BorderColor =8355711
+                            ForeColor =8355711
+                            Name ="lblNachame_Name"
+                            Caption ="Nachname_Name:"
+                            GridlineColor =10921638
+                            LayoutCachedTop =2834
+                            LayoutCachedWidth =1980
+                            LayoutCachedHeight =3174
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =1700
+                    Top =3458
+                    Height =340
+                    TabIndex =5
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="txtTitel"
+                    ControlSource ="Titel"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =1700
+                    LayoutCachedTop =3458
+                    LayoutCachedWidth =3401
+                    LayoutCachedHeight =3798
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Top =3458
+                            Width =690
+                            Height =340
+                            BorderColor =8355711
+                            ForeColor =8355711
+                            Name ="lblTitel"
+                            Caption ="Titel:"
+                            GridlineColor =10921638
+                            LayoutCachedTop =3458
+                            LayoutCachedWidth =690
+                            LayoutCachedHeight =3798
+                        End
+                    End
+                End
+                Begin ComboBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    ListWidth =1440
+                    Left =1700
+                    Top =5329
+                    Height =340
+                    TabIndex =6
+                    BorderColor =10921638
+                    ForeColor =3484194
+                    Name ="cmbStatus"
+                    ControlSource ="Status"
+                    RowSourceType ="Table/Query"
+                    RowSource ="tbl_Mitglieder"
+                    ColumnWidths ="1440"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =1700
+                    LayoutCachedTop =5329
+                    LayoutCachedWidth =3401
+                    LayoutCachedHeight =5669
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Top =5329
+                            Width =720
+                            Height =340
+                            BorderColor =8355711
+                            ForeColor =8355711
+                            Name ="lblStatus"
+                            Caption ="Status:"
+                            GridlineColor =10921638
+                            LayoutCachedTop =5329
+                            LayoutCachedWidth =720
+                            LayoutCachedHeight =5669
+                        End
+                    End
+                End
+                Begin ComboBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    ListWidth =1440
+                    Left =2267
+                    Top =4194
+                    Height =340
+                    TabIndex =7
+                    BorderColor =10921638
+                    ForeColor =3484194
+                    Name ="cmbMitgliedsgruppe"
+                    ControlSource ="Mitgliedsgruppe"
+                    RowSourceType ="Table/Query"
+                    RowSource ="tbl_Mitglieder"
+                    ColumnWidths ="1440"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =2267
+                    LayoutCachedTop =4194
+                    LayoutCachedWidth =3968
+                    LayoutCachedHeight =4534
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Top =4195
+                            Width =1740
+                            Height =340
+                            BorderColor =8355711
+                            ForeColor =8355711
+                            Name ="Mitgliedsgruppe:_Bezeichnungsfeld"
+                            Caption ="Mitgliedsgruppe:"
+                            EventProcPrefix ="Mitgliedsgruppe__Bezeichnungsfeld"
+                            GridlineColor =10921638
+                            LayoutCachedTop =4195
+                            LayoutCachedWidth =1740
+                            LayoutCachedHeight =4535
+                        End
+                    End
+                End
+                Begin ComboBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    ListWidth =1440
+                    Left =2267
+                    Top =4762
+                    Height =340
+                    TabIndex =8
+                    BorderColor =10921638
+                    ForeColor =3484194
+                    Name ="cmbMitgliedstyp"
+                    ControlSource ="Mitgliedstyp"
+                    RowSourceType ="Table/Query"
+                    RowSource ="tbl_Mitglieder"
+                    ColumnWidths ="1440"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =2267
+                    LayoutCachedTop =4762
+                    LayoutCachedWidth =3968
+                    LayoutCachedHeight =5102
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Top =4762
+                            Width =1380
+                            Height =340
+                            BorderColor =8355711
+                            ForeColor =8355711
+                            Name ="lblMitgliedstyp"
+                            Caption ="Mitgliedstyp:"
+                            GridlineColor =10921638
+                            LayoutCachedTop =4762
+                            LayoutCachedWidth =1380
+                            LayoutCachedHeight =5102
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =1700
+                    Top =5896
+                    Height =340
+                    TabIndex =9
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="txtEmail"
+                    ControlSource ="Email"
+                    BeforeUpdate ="[Event Procedure]"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =1700
+                    LayoutCachedTop =5896
+                    LayoutCachedWidth =3401
+                    LayoutCachedHeight =6236
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Top =5896
+                            Width =690
+                            Height =340
+                            BorderColor =8355711
+                            ForeColor =8355711
+                            Name ="lblEmail"
+                            Caption ="Email:"
+                            GridlineColor =10921638
+                            LayoutCachedTop =5896
+                            LayoutCachedWidth =690
+                            LayoutCachedHeight =6236
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =1700
+                    Top =6406
+                    Height =315
+                    TabIndex =10
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="txtTelefon"
+                    ControlSource ="Telefon"
+                    BeforeUpdate ="[Event Procedure]"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =1700
+                    LayoutCachedTop =6406
+                    LayoutCachedWidth =3401
+                    LayoutCachedHeight =6721
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Top =6406
+                            Width =975
+                            Height =340
+                            BorderColor =8355711
+                            ForeColor =8355711
+                            Name ="lblTelefon"
+                            Caption ="Telefon:"
+                            GridlineColor =10921638
+                            LayoutCachedTop =6406
+                            LayoutCachedWidth =975
+                            LayoutCachedHeight =6746
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =1700
+                    Top =6916
+                    Height =315
+                    TabIndex =11
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="txtMobil"
+                    ControlSource ="Mobil"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =1700
+                    LayoutCachedTop =6916
+                    LayoutCachedWidth =3401
+                    LayoutCachedHeight =7231
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Top =6916
+                            Width =690
+                            Height =340
+                            BorderColor =8355711
+                            ForeColor =8355711
+                            Name ="lblMobil"
+                            Caption ="Mobil:"
+                            GridlineColor =10921638
+                            LayoutCachedTop =6916
+                            LayoutCachedWidth =690
+                            LayoutCachedHeight =7256
+                        End
+                    End
+                End
+                Begin TextBox
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =1700
+                    Top =7426
+                    Height =340
+                    TabIndex =12
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="txtBeitrag"
+                    ControlSource ="Beitrag"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =1700
+                    LayoutCachedTop =7426
+                    LayoutCachedWidth =3401
+                    LayoutCachedHeight =7766
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Top =7426
+                            Width =690
+                            Height =340
+                            BorderColor =8355711
+                            ForeColor =8355711
+                            Name ="lblBeitrag"
+                            Caption ="Beitrag:"
+                            GridlineColor =10921638
+                            LayoutCachedTop =7426
+                            LayoutCachedWidth =690
+                            LayoutCachedHeight =7766
+                        End
+                    End
+                End
+                Begin CheckBox
+                    OverlapFlags =85
+                    Left =2267
+                    Top =7937
+                    Width =284
+                    Height =340
+                    TabIndex =13
+                    BorderColor =10921638
+                    Name ="chkBeitragszahlung"
+                    ControlSource ="Beitragszahlung_Aktiv"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =2267
+                    LayoutCachedTop =7937
+                    LayoutCachedWidth =2551
+                    LayoutCachedHeight =8277
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Top =7937
+                            Width =2085
+                            Height =340
+                            BorderColor =8355711
+                            ForeColor =8355711
+                            Name ="lblBeitragszahlung"
+                            Caption ="Beitragszahlung aktiv:"
+                            GridlineColor =10921638
+                            LayoutCachedTop =7937
+                            LayoutCachedWidth =2085
+                            LayoutCachedHeight =8277
+                        End
+                    End
+                End
+                Begin TextBox
+                    CanGrow = NotDefault
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =1700
+                    Top =8560
+                    Height =315
+                    TabIndex =14
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="txtAnmerkungen"
+                    ControlSource ="Anmerkungen"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =1700
+                    LayoutCachedTop =8560
+                    LayoutCachedWidth =3401
+                    LayoutCachedHeight =8875
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Top =8560
+                            Width =1590
+                            Height =315
+                            BorderColor =8355711
+                            ForeColor =8355711
+                            Name ="lblAnmerkungen"
+                            Caption ="Anmerkungen:"
+                            GridlineColor =10921638
+                            LayoutCachedTop =8560
+                            LayoutCachedWidth =1590
+                            LayoutCachedHeight =8875
+                        End
+                    End
+                End
+                Begin Subform
+                    OverlapFlags =215
+                    Left =566
+                    Top =9524
+                    Width =10770
+                    Height =7785
+                    TabIndex =15
+                    BorderColor =10921638
+                    Name ="subfrmAdressen"
+                    SourceObject ="Table.tbl_Mitglied_Adressen"
+                    LinkChildFields ="MitgliedID"
+                    LinkMasterFields ="MitgliedID"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =566
+                    LayoutCachedTop =9524
+                    LayoutCachedWidth =11336
+                    LayoutCachedHeight =17309
+                    Begin
+                        Begin Label
+                            OverlapFlags =93
+                            Left =566
+                            Top =9284
+                            Width =2385
+                            Height =315
+                            BorderColor =8355711
+                            ForeColor =8355711
+                            Name ="subfrmMitgliedAdressen Beschriftung"
+                            Caption ="subfrmMitgliedAdressen"
+                            EventProcPrefix ="subfrmMitgliedAdressen_Beschriftung"
+                            GridlineColor =10921638
+                            LayoutCachedLeft =566
+                            LayoutCachedTop =9284
+                            LayoutCachedWidth =2951
+                            LayoutCachedHeight =9599
+                        End
+                    End
+                End
+            End
+        End
+    End
+End
+CodeBehindForm
+' See "frmUnterMitgliedÄndern.cls"

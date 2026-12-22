@@ -1,0 +1,689 @@
+﻿Version =20
+VersionRequired =20
+Begin Report
+    LayoutForPrint = NotDefault
+    DividingLines = NotDefault
+    AllowDesignChanges = NotDefault
+    DateGrouping =1
+    GrpKeepTogether =1
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    GridY =10
+    Width =11179
+    DatasheetFontHeight =11
+    ItemSuffix =25
+    RecSrcDt = Begin
+        0x69311569bba4e640
+    End
+    RecordSource ="qry_Zuwendungen_Monat"
+    Caption ="rpt_Zuwendungsaufstellung"
+    DatasheetFontName ="Calibri"
+    FilterOnLoad =0
+    FitToPage =1
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =15921906
+    DatasheetGridlinesColor12 =0
+    FitToScreen =1
+    DatasheetBackThemeColorIndex =1
+    BorderThemeColorIndex =3
+    ThemeFontIndex =1
+    ForeThemeColorIndex =0
+    AlternateBackThemeColorIndex =1
+    AlternateBackShade =95.0
+    Begin
+        Begin Label
+            BackStyle =0
+            FontSize =11
+            FontName ="Calibri"
+            ThemeFontIndex =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =0
+            BorderTint =50.0
+            ForeThemeColorIndex =0
+            ForeTint =50.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin TextBox
+            AddColon = NotDefault
+            FELineBreak = NotDefault
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            FontName ="Calibri"
+            AsianLineBreak =1
+            ShowDatePicker =0
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =1
+            BorderShade =65.0
+            ThemeFontIndex =1
+            ForeThemeColorIndex =0
+            ForeTint =75.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin BreakLevel
+            GroupHeader = NotDefault
+            GroupFooter = NotDefault
+            ControlSource ="Zuwendungsart"
+        End
+        Begin BreakLevel
+            ControlSource ="Nachname_Name"
+        End
+        Begin BreakLevel
+            ControlSource ="Vorname"
+        End
+        Begin FormHeader
+            KeepTogether = NotDefault
+            Height =939
+            Name ="Berichtskopf"
+            AutoHeight =1
+            AlternateBackThemeColorIndex =1
+            AlternateBackShade =95.0
+            BackThemeColorIndex =2
+            BackTint =20.0
+            Begin
+                Begin Label
+                    Left =57
+                    Top =57
+                    Width =4650
+                    Height =540
+                    FontSize =20
+                    BorderColor =8355711
+                    ForeColor =8355711
+                    Name ="Bezeichnungsfeld22"
+                    Caption ="rpt_Zuwendungsaufstellung"
+                    GridlineColor =10921638
+                    LayoutCachedLeft =57
+                    LayoutCachedTop =57
+                    LayoutCachedWidth =4707
+                    LayoutCachedHeight =597
+                End
+            End
+        End
+        Begin PageHeader
+            Height =429
+            Name ="Seitenkopfbereich"
+            AutoHeight =1
+            AlternateBackThemeColorIndex =1
+            AlternateBackShade =95.0
+            BackThemeColorIndex =1
+            Begin
+                Begin Label
+                    TextAlign =1
+                    Left =342
+                    Top =57
+                    Width =912
+                    Height =315
+                    BorderColor =8355711
+                    ForeColor =8355711
+                    Name ="Zuwendungsart_Bezeichnungsfeld"
+                    Caption ="Zuwendungsart"
+                    Tag ="DetachedLabel"
+                    GridlineStyleBottom =1
+                    GridlineColor =10921638
+                    LayoutCachedLeft =342
+                    LayoutCachedTop =57
+                    LayoutCachedWidth =1254
+                    LayoutCachedHeight =372
+                End
+                Begin Label
+                    TextAlign =1
+                    Left =1596
+                    Top =57
+                    Width =1824
+                    Height =315
+                    BorderColor =8355711
+                    ForeColor =8355711
+                    Name ="Nachname_Name_Bezeichnungsfeld"
+                    Caption ="Nachname_Name"
+                    Tag ="DetachedLabel"
+                    GridlineStyleBottom =1
+                    GridlineColor =10921638
+                    LayoutCachedLeft =1596
+                    LayoutCachedTop =57
+                    LayoutCachedWidth =3420
+                    LayoutCachedHeight =372
+                End
+                Begin Label
+                    TextAlign =1
+                    Left =3477
+                    Top =57
+                    Width =912
+                    Height =315
+                    BorderColor =8355711
+                    ForeColor =8355711
+                    Name ="Vorname_Bezeichnungsfeld"
+                    Caption ="Vorname"
+                    Tag ="DetachedLabel"
+                    GridlineStyleBottom =1
+                    GridlineColor =10921638
+                    LayoutCachedLeft =3477
+                    LayoutCachedTop =57
+                    LayoutCachedWidth =4389
+                    LayoutCachedHeight =372
+                End
+                Begin Label
+                    TextAlign =1
+                    Left =4446
+                    Top =57
+                    Width =627
+                    Height =315
+                    BorderColor =8355711
+                    ForeColor =8355711
+                    Name ="Lfd_Nr_Bezeichnungsfeld"
+                    Caption ="Lfd_Nr"
+                    Tag ="DetachedLabel"
+                    GridlineStyleBottom =1
+                    GridlineColor =10921638
+                    LayoutCachedLeft =4446
+                    LayoutCachedTop =57
+                    LayoutCachedWidth =5073
+                    LayoutCachedHeight =372
+                End
+                Begin Label
+                    TextAlign =3
+                    Left =5130
+                    Top =57
+                    Width =456
+                    Height =315
+                    BorderColor =8355711
+                    ForeColor =8355711
+                    Name ="Eingangsdatum_Bezeichnungsfeld"
+                    Caption ="Eingangsdatum"
+                    Tag ="DetachedLabel"
+                    GridlineStyleBottom =1
+                    GridlineColor =10921638
+                    LayoutCachedLeft =5130
+                    LayoutCachedTop =57
+                    LayoutCachedWidth =5586
+                    LayoutCachedHeight =372
+                End
+                Begin Label
+                    TextAlign =3
+                    Left =5643
+                    Top =57
+                    Width =912
+                    Height =315
+                    BorderColor =8355711
+                    ForeColor =8355711
+                    Name ="Betrag_Bezeichnungsfeld"
+                    Caption ="Betrag"
+                    Tag ="DetachedLabel"
+                    GridlineStyleBottom =1
+                    GridlineColor =10921638
+                    LayoutCachedLeft =5643
+                    LayoutCachedTop =57
+                    LayoutCachedWidth =6555
+                    LayoutCachedHeight =372
+                End
+                Begin Label
+                    TextAlign =1
+                    Left =6612
+                    Top =57
+                    Width =1824
+                    Height =315
+                    BorderColor =8355711
+                    ForeColor =8355711
+                    Name ="Straße_Bezeichnungsfeld"
+                    Caption ="Straße"
+                    Tag ="DetachedLabel"
+                    GridlineStyleBottom =1
+                    GridlineColor =10921638
+                    LayoutCachedLeft =6612
+                    LayoutCachedTop =57
+                    LayoutCachedWidth =8436
+                    LayoutCachedHeight =372
+                End
+                Begin Label
+                    TextAlign =1
+                    Left =8493
+                    Top =57
+                    Width =627
+                    Height =315
+                    BorderColor =8355711
+                    ForeColor =8355711
+                    Name ="Hausnummer_Bezeichnungsfeld"
+                    Caption ="Hausnummer"
+                    Tag ="DetachedLabel"
+                    GridlineStyleBottom =1
+                    GridlineColor =10921638
+                    LayoutCachedLeft =8493
+                    LayoutCachedTop =57
+                    LayoutCachedWidth =9120
+                    LayoutCachedHeight =372
+                End
+                Begin Label
+                    TextAlign =1
+                    Left =9177
+                    Top =57
+                    Width =399
+                    Height =315
+                    BorderColor =8355711
+                    ForeColor =8355711
+                    Name ="PLZ_Bezeichnungsfeld"
+                    Caption ="PLZ"
+                    Tag ="DetachedLabel"
+                    GridlineStyleBottom =1
+                    GridlineColor =10921638
+                    LayoutCachedLeft =9177
+                    LayoutCachedTop =57
+                    LayoutCachedWidth =9576
+                    LayoutCachedHeight =372
+                End
+                Begin Label
+                    TextAlign =1
+                    Left =9633
+                    Top =57
+                    Width =912
+                    Height =315
+                    BorderColor =8355711
+                    ForeColor =8355711
+                    Name ="Stadt_Bezeichnungsfeld"
+                    Caption ="Stadt"
+                    Tag ="DetachedLabel"
+                    GridlineStyleBottom =1
+                    GridlineColor =10921638
+                    LayoutCachedLeft =9633
+                    LayoutCachedTop =57
+                    LayoutCachedWidth =10545
+                    LayoutCachedHeight =372
+                End
+                Begin Label
+                    TextAlign =1
+                    Left =10602
+                    Top =57
+                    Width =520
+                    Height =315
+                    BorderColor =8355711
+                    ForeColor =8355711
+                    Name ="Land_Bezeichnungsfeld"
+                    Caption ="Land"
+                    Tag ="DetachedLabel"
+                    GridlineStyleBottom =1
+                    GridlineColor =10921638
+                    LayoutCachedLeft =10602
+                    LayoutCachedTop =57
+                    LayoutCachedWidth =11122
+                    LayoutCachedHeight =372
+                End
+            End
+        End
+        Begin BreakHeader
+            KeepTogether = NotDefault
+            Height =387
+            Name ="Gruppenkopf0"
+            AutoHeight =1
+            AlternateBackThemeColorIndex =1
+            AlternateBackShade =95.0
+            BackThemeColorIndex =1
+            Begin
+                Begin TextBox
+                    DecimalPlaces =0
+                    OldBorderStyle =0
+                    IMESentenceMode =3
+                    Left =342
+                    Width =912
+                    Height =330
+                    ColumnWidth =2100
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="Zuwendungsart"
+                    ControlSource ="Zuwendungsart"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =342
+                    LayoutCachedWidth =1254
+                    LayoutCachedHeight =330
+                End
+            End
+        End
+        Begin Section
+            KeepTogether = NotDefault
+            Height =387
+            Name ="Detailbereich"
+            AutoHeight =1
+            AlternateBackThemeColorIndex =1
+            AlternateBackShade =95.0
+            BackThemeColorIndex =1
+            Begin
+                Begin TextBox
+                    OldBorderStyle =0
+                    IMESentenceMode =3
+                    Left =1596
+                    Width =1824
+                    Height =330
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="Nachname_Name"
+                    ControlSource ="Nachname_Name"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =1596
+                    LayoutCachedWidth =3420
+                    LayoutCachedHeight =330
+                End
+                Begin TextBox
+                    OldBorderStyle =0
+                    IMESentenceMode =3
+                    Left =3477
+                    Width =912
+                    Height =330
+                    TabIndex =1
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="Vorname"
+                    ControlSource ="Vorname"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =3477
+                    LayoutCachedWidth =4389
+                    LayoutCachedHeight =330
+                End
+                Begin TextBox
+                    OldBorderStyle =0
+                    IMESentenceMode =3
+                    Left =4446
+                    Width =627
+                    Height =330
+                    TabIndex =2
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="Lfd_Nr"
+                    ControlSource ="Lfd_Nr"
+                    StatusBarText ="Laufende Nummerierung"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =4446
+                    LayoutCachedWidth =5073
+                    LayoutCachedHeight =330
+                End
+                Begin TextBox
+                    OldBorderStyle =0
+                    IMESentenceMode =3
+                    Left =5130
+                    Width =456
+                    Height =330
+                    TabIndex =3
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="Eingangsdatum"
+                    ControlSource ="Eingangsdatum"
+                    Format ="Short Date"
+                    GridlineColor =10921638
+                    ShowDatePicker =1
+
+                    LayoutCachedLeft =5130
+                    LayoutCachedWidth =5586
+                    LayoutCachedHeight =330
+                End
+                Begin TextBox
+                    OldBorderStyle =0
+                    IMESentenceMode =3
+                    Left =5643
+                    Width =912
+                    Height =330
+                    TabIndex =4
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="Betrag"
+                    ControlSource ="Betrag"
+                    Format ="#,##0.00 €;-#,##0.00 €"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =5643
+                    LayoutCachedWidth =6555
+                    LayoutCachedHeight =330
+                    CurrencySymbol ="€"
+                    ColLCID =6153
+                End
+                Begin TextBox
+                    OldBorderStyle =0
+                    IMESentenceMode =3
+                    Left =6612
+                    Width =1824
+                    Height =330
+                    TabIndex =5
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="Straße"
+                    ControlSource ="Straße"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =6612
+                    LayoutCachedWidth =8436
+                    LayoutCachedHeight =330
+                End
+                Begin TextBox
+                    OldBorderStyle =0
+                    IMESentenceMode =3
+                    Left =8493
+                    Width =627
+                    Height =330
+                    TabIndex =6
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="Hausnummer"
+                    ControlSource ="Hausnummer"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =8493
+                    LayoutCachedWidth =9120
+                    LayoutCachedHeight =330
+                End
+                Begin TextBox
+                    OldBorderStyle =0
+                    IMESentenceMode =3
+                    Left =9177
+                    Width =399
+                    Height =330
+                    TabIndex =7
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="PLZ"
+                    ControlSource ="PLZ"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =9177
+                    LayoutCachedWidth =9576
+                    LayoutCachedHeight =330
+                End
+                Begin TextBox
+                    OldBorderStyle =0
+                    IMESentenceMode =3
+                    Left =9633
+                    Width =912
+                    Height =330
+                    TabIndex =8
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="Stadt"
+                    ControlSource ="Stadt"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =9633
+                    LayoutCachedWidth =10545
+                    LayoutCachedHeight =330
+                End
+                Begin TextBox
+                    OldBorderStyle =0
+                    IMESentenceMode =3
+                    Left =10602
+                    Width =520
+                    Height =330
+                    TabIndex =9
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="Land"
+                    ControlSource ="Land"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =10602
+                    LayoutCachedWidth =11122
+                    LayoutCachedHeight =330
+                End
+            End
+        End
+        Begin BreakFooter
+            KeepTogether = NotDefault
+            CanGrow = NotDefault
+            CanShrink = NotDefault
+            Height =1134
+            Name ="Gruppenfuß0"
+            AutoHeight =255
+            AlternateBackThemeColorIndex =1
+            AlternateBackShade =95.0
+            BackThemeColorIndex =1
+            Begin
+                Begin TextBox
+                    OldBorderStyle =0
+                    IMESentenceMode =3
+                    Left =4446
+                    Top =5
+                    Width =627
+                    Height =315
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="AccessTotalsLfd_Nr1"
+                    ControlSource ="=Count([Lfd_Nr])"
+                    ControlTipText ="Lfd_Nr Anzahl von Werten"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =4446
+                    LayoutCachedTop =5
+                    LayoutCachedWidth =5073
+                    LayoutCachedHeight =320
+                End
+                Begin TextBox
+                    OldBorderStyle =0
+                    OverlapFlags =4
+                    IMESentenceMode =3
+                    Left =5643
+                    Top =5
+                    Width =912
+                    Height =315
+                    TabIndex =1
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="AccessTotalsBetrag1"
+                    ControlSource ="=Sum([Betrag])"
+                    Format ="#,##0.00 €;-#,##0.00 €"
+                    ControlTipText ="Betrag Summe"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =5643
+                    LayoutCachedTop =5
+                    LayoutCachedWidth =6555
+                    LayoutCachedHeight =320
+                    CurrencySymbol ="€"
+                    ColLCID =6153
+                End
+            End
+        End
+        Begin PageFooter
+            Height =558
+            Name ="Seitenfußbereich"
+            AutoHeight =1
+            AlternateBackThemeColorIndex =1
+            AlternateBackShade =95.0
+            BackThemeColorIndex =1
+            Begin
+                Begin TextBox
+                    OldBorderStyle =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =57
+                    Top =228
+                    Width =5040
+                    Height =330
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="Text23"
+                    ControlSource ="=Now()"
+                    Format ="Long Date"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =57
+                    LayoutCachedTop =228
+                    LayoutCachedWidth =5097
+                    LayoutCachedHeight =558
+                End
+                Begin TextBox
+                    OldBorderStyle =0
+                    TextAlign =3
+                    IMESentenceMode =3
+                    Left =6082
+                    Top =228
+                    Width =5040
+                    Height =330
+                    TabIndex =1
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="Text24"
+                    ControlSource ="=\"Seite \" & [Page] & \" von \" & [Pages]"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =6082
+                    LayoutCachedTop =228
+                    LayoutCachedWidth =11122
+                    LayoutCachedHeight =558
+                End
+            End
+        End
+        Begin FormFooter
+            KeepTogether = NotDefault
+            Height =320
+            Name ="Berichtsfuß"
+            AutoHeight =1
+            AlternateBackThemeColorIndex =1
+            AlternateBackShade =95.0
+            BackThemeColorIndex =1
+            Begin
+                Begin TextBox
+                    OldBorderStyle =0
+                    IMESentenceMode =3
+                    Left =4446
+                    Top =5
+                    Width =627
+                    Height =315
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="AccessTotalsLfd_Nr"
+                    ControlSource ="=Count([Lfd_Nr])"
+                    ControlTipText ="Lfd_Nr Anzahl von Werten"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =4446
+                    LayoutCachedTop =5
+                    LayoutCachedWidth =5073
+                    LayoutCachedHeight =320
+                End
+                Begin TextBox
+                    OldBorderStyle =0
+                    OverlapFlags =4
+                    IMESentenceMode =3
+                    Left =5643
+                    Top =5
+                    Width =912
+                    Height =315
+                    TabIndex =1
+                    BorderColor =10921638
+                    ForeColor =4210752
+                    Name ="AccessTotalsBetrag"
+                    ControlSource ="=Sum([Betrag])"
+                    Format ="#,##0.00 €;-#,##0.00 €"
+                    ControlTipText ="Betrag Summe"
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =5643
+                    LayoutCachedTop =5
+                    LayoutCachedWidth =6555
+                    LayoutCachedHeight =320
+                    CurrencySymbol ="€"
+                    ColLCID =6153
+                End
+            End
+        End
+    End
+End
